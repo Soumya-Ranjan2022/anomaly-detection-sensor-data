@@ -1,8 +1,8 @@
-\# 🚨 Anomaly Detection in Sensor Data
+# Anomaly Detection in Sensor Data
 
 
 
-\## 📌 Problem Statement
+## Problem Statement
 
 
 
@@ -18,11 +18,9 @@ A major challenge is \*\*severe class imbalance\*\*, where anomalies represent a
 
 
 
-\---
 
 
-
-\## 📊 Data Overview
+## Data Overview
 
 
 
@@ -30,31 +28,29 @@ The dataset is provided in Parquet format:
 
 
 
-\* `train.parquet` → Training dataset
+* `train.parquet` → Training dataset
 
-\* `test.parquet` → Test dataset
+* `test.parquet` → Test dataset
 
-\* `submission.parquet` → Final predictions
-
-
-
-\### Features:
+* `submission.parquet` → Final predictions
 
 
 
-\* \*\*Date\*\* → Timestamp of observation
-
-\* \*\*X1 – X5\*\* → Sensor readings
-
-\* \*\*target\*\* → Anomaly indicator (1 = anomaly, 0 = normal)
+### Features:
 
 
 
-\---
+* **Date** → Timestamp of observation
+
+* **X1 – X5** → Sensor readings
+
+* **target** → Anomaly indicator (1 = anomaly, 0 = normal)
 
 
 
-\## 🔄 Workflow
+
+
+## Workflow
 
 
 
@@ -62,151 +58,131 @@ The project follows a structured machine learning pipeline:
 
 
 
-1\. \*\*Exploratory Data Analysis (EDA)\*\*
+1. **Exploratory Data Analysis (EDA)**
 
 
 
-&#x20;  \* Identified severe class imbalance (\~0.86% anomalies)
+* Identified severe class imbalance (~0.86% anomalies)
 
-&#x20;  \* Analyzed feature distributions and correlations
+* Analyzed feature distributions and correlations
 
 
 
-2\. \*\*Feature Engineering\*\*
+2. **Feature Engineering**
 
 
 
-&#x20;  \* Time-based features: hour, day, month
+* Time-based features: hour, day, month
 
-&#x20;  \* Statistical features: rolling mean, rolling standard deviation
+* Statistical features: rolling mean, rolling standard deviation
 
-&#x20;  \* Z-score for anomaly sensitivity
+* Z-score for anomaly sensitivity
 
 
 
-3\. \*\*Model Building\*\*
+3. **Model Building**
 
 
 
-&#x20;  \* Logistic Regression
+* Logistic Regression
 
-&#x20;  \* Random Forest
+* Random Forest
 
-&#x20;  \* XGBoost
+* XGBoost
 
 
 
-4\. \*\*Evaluation Metrics\*\*
+4. **Evaluation Metrics**
 
 
 
-&#x20;  \* Precision
+* Precision
 
-&#x20;  \* Recall
+* Recall
 
-&#x20;  \* F1-score (primary focus due to imbalance)
+* F1-score (primary focus due to imbalance)
 
 
 
-5\. \*\*Cross-Validation\*\*
+5. **Cross-Validation**
 
 
+* Ensured model stability and generalization
 
-&#x20;  \* Ensured model stability and generalization
 
 
+6. **Final Prediction**
 
-6\. \*\*Final Prediction\*\*
 
 
+* Generated predictions on test data
 
-&#x20;  \* Generated predictions on test data
+* Created submission file
 
-&#x20;  \* Created submission file
 
 
 
-\---
 
+## Models & Performance
 
 
-\## 🧠 Models \& Performance
 
+* Logistic Regression struggled with class imbalance
 
+* Tree-based models performed significantly better
 
-\* Logistic Regression struggled with class imbalance
+* **Random Forest** achieved the best anomaly detection performance
 
-\* Tree-based models performed significantly better
+* **XGBoost** provided stable and consistent results
 
-\* \*\*Random Forest\*\* achieved the best anomaly detection performance
 
-\* \*\*XGBoost\*\* provided stable and consistent results
 
 
 
-\---
 
 
+##  Key Insights
 
-\## 📈 Key Insights
 
 
+* Severe class imbalance requires careful metric selection
 
-\* Severe class imbalance requires careful metric selection
+* Feature engineering played a critical role in performance
 
-\* Feature engineering played a critical role in performance
+* Temporal and rolling statistical features improved anomaly detection
 
-\* Temporal and rolling statistical features improved anomaly detection
+* Ensemble models are highly effective for this type of problem
 
-\* Ensemble models are highly effective for this type of problem
 
 
 
-\---
 
 
 
-\## 🛠️ Technologies Used
+## 🛠️ Technologies Used
 
 
 
-\* Python
+* Python
 
-\* Pandas, NumPy
+* Pandas, NumPy
 
-\* Scikit-learn
+* Scikit-learn
 
-\* XGBoost
+* XGBoost
 
-\* Matplotlib / Seaborn
+* Matplotlib / Seaborn
 
 
 
-\---
 
 
 
-\## ▶️ How to Run
+##  Conclusion
 
 
 
-1\. Clone the repository
-
-2\. Open `anomaly\_detection.ipynb`
-
-3\. Run all cells
-
-
-
-\---
-
-
-
-\## 📌 Conclusion
-
-
-
-This project demonstrates that combining \*\*feature engineering with ensemble models\*\* provides a strong baseline for anomaly detection in industrial sensor data.
+This project demonstrates that combining **feature engineering with ensemble models** provides a strong baseline for anomaly detection in industrial sensor data.
 
 
 
@@ -214,29 +190,33 @@ Random Forest and XGBoost effectively handled class imbalance and improved detec
 
 
 
-\---
 
 
 
-\## 🚀 Future Improvements
+
+## Future Improvements
 
 
 
-\* Deep learning models (Autoencoders, LSTM)
+* Deep learning models (Autoencoders, LSTM)
 
-\* Hyperparameter tuning
+* Hyperparameter tuning
 
-\* Real-time anomaly detection system
+* Real-time anomaly detection system
 
-\* Deployment using Streamlit
-
-
-
-\---
+* Deployment using Streamlit
 
 
 
-\## 👤 Author
+
+
+
+
+## Author  
+**Soumya Ranjan Moharana**  
+- 💼 [LinkedIn](https://www.linkedin.com/in/soumya-ranjan-moharana-914477268)  
+- 📧 [Email](mailto:soumyaranjanmoharana56@gmail.com)  
+
 
 
 
